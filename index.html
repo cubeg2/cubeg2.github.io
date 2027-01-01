@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cube G2 Editor</title>
-<meta name="description" content="A free, open-source patch editor for the Clavia Nord Modular G2, native on Apple silicon Macs. Public beta for macOS 15 and later.">
+<meta name="description" content="A free, open-source patch editor for the Clavia Nord Modular G2, native on Apple silicon Macs. For macOS 15 and later.">
 <meta property="og:title" content="Cube G2 Editor">
 <meta property="og:description" content="A free, open-source patch editor for the Clavia Nord Modular G2, native on Apple silicon Macs.">
 <meta property="og:image" content="https://cubeg2.github.io/assets/editor-main-960.jpg">
@@ -183,46 +183,17 @@ footer .links a:hover{color:var(--fg)}
       <path d="M120,190 C190,470 410,470 480,420" stroke="#e8e8e8"/><circle cx="120" cy="190" r="11" stroke="#e8e8e8"/><circle cx="480" cy="420" r="11" stroke="#e8e8e8"/>
     </svg>
     <div class="wrap">
-      <span class="badge"><i></i>Public beta 0.1.12</span>
+      <span class="badge"><i></i>Version 1.0.0</span>
       <img class="logo" src="assets/logo.svg" alt="Cube G2 Editor" width="560" height="149">
       <p class="tagline">A modern editor for the Nord Modular G2</p>
       <p class="lead" style="margin-left:auto;margin-right:auto">Free and open source, native on Apple silicon Macs. The familiar G2 layout and workflow, live with your synth over USB. Every feature stays free for everyone.</p>
       <div class="cta">
-        <a class="btn primary" data-download href="https://github.com/cubeg2/cube-g2-editor/releases/download/v0.1.12/Cube-G2-Editor-0.1.12-beta.dmg">
+        <a class="btn primary" data-download href="https://github.com/cubeg2/cube-g2-editor/releases/download/v1.0/Cube-G2-Editor-1.0.dmg">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
           Download for Mac</a>
         <a class="btn ghost" href="https://github.com/cubeg2/cube-g2-editor">View source on GitHub</a>
       </div>
       <p class="meta"><span data-file>macOS 15 or later</span><span>Apple silicon</span><span>GPL-3.0</span></p>
-    </div>
-  </section>
-
-  <section class="beta" id="next-version" aria-label="Next version and survey">
-    <div class="wrap">
-      <div class="box">
-        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg></div>
-        <div>
-          <h2>A new version is on the way, January 1 at the latest</h2>
-          <p>Want it sooner? Fill in a short survey (about 2 minutes). Once 20 people have answered, I'll release it within two days.</p>
-          <div class="cta">
-            <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeoSqP36jOIYzCsFLuSn4FeuDXhBNf7V5pTh8YGOJLwOELDuQ/viewform">Fill in the survey</a>
-          </div>
-          <p class="small"><b>What's new:</b></p>
-          <p class="small">• Work with several G2s at once: choose the one you edit in the top bar, or give each its own window. Copy modules between them, and send a patch or a whole performance from one G2 to another. Do you have two G2s? Please try it and tell me how it works.</p>
-          <p class="small">• New Perf button next to slots A–D: it switches the G2 between Patch and Performance mode, and the editor shows the four patches of that mode.</p>
-          <p class="small">• A separate Patch Mutator in every slot, as in the original editor.</p>
-          <p class="small">• Automatic knob assignment: Auto Assign, Fill Free Pages and the new Assign Wizard.</p>
-          <p class="small">• Right-click on switches and selector screens shows the list of values together with the rest of the menu.</p>
-          <p class="small">• The editor can offer to save your patch in the G2 when you quit (Settings ▸ General, off by default).</p>
-          <p class="small">• Loading a patch into a slot treats the keyboard as the original editor does, with an option in Settings.</p>
-          <p class="small">• Undo (⌘Z) now also works from floating panels and for the patch name, and gives back the Patch or Performance mode of the G2.</p>
-          <p class="small">• Select several knob assignments in Parameter Overview and clear them at once.</p>
-          <p class="small">• Performance: the slot you select on the Nord is now shown in the editor.</p>
-          <p class="small">• Morphs: more reliable copying and clearing, and no Morph Assign where the original editor has none.</p>
-          <p class="small">• Overlapping modules are moved apart when a patch is opened.</p>
-          <p class="small">• The slot bar fits better on smaller screens, and View ▸ Octave Buttons shows or hides the Oct buttons.</p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -235,21 +206,30 @@ footer .links a:hover{color:var(--fg)}
     </div>
   </section>
 
-  <section class="beta" aria-label="Early beta">
+  <section class="beta" id="whats-new" aria-label="New in 1.0.0">
     <div class="wrap">
       <div class="box">
-        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2l1.9 1.9M16 2l-1.9 1.9M9 7.1V6a3 3 0 016 0v1.1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 014-4h4a4 4 0 014 4v3c0 3.3-2.7 6-6 6zM12 20v-9M6 13H2m4 4l-3 2m3-10L3 7m15 6h4m-4 4l3 2m-3-10l3-2"/></svg></div>
+        <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div>
         <div>
-          <h2>This is an early beta</h2>
-          <p>Cube G2 Editor 0.1.12 is an early public beta. Please try everything you do with your G2: open and save patches, edit live, play performances, use variations, morphs and banks. Tell us what doesn't work, what looks wrong or what feels awkward. Every report helps, even a small one.</p>
+          <h2>New in 1.0.0</h2>
+          <p>Cube G2 Editor is no longer a beta. Much of this version started as one sentence from a user.</p>
+          <p class="small">• <b>Several G2s at once:</b> choose the one you edit in the top bar, or give each its own window. Do you have two G2s? Please tell me how it works.</p>
+          <p class="small">• <b>Module descriptions</b> when you point at a module, and the G2 manual opens on the right page.</p>
+          <p class="small">• <b>Duplicate modules:</b> Option-drag or ⌘D, with settings and cables.</p>
+          <p class="small">• <b>Sequence Editor, rebuilt from scratch:</b> patterns up to 128 steps, chords with suggestions, a second melody that follows the first, a whole loop from one button.</p>
+          <p class="small">• <b>New looks:</b> Old School in the colors of the first editor, two dark ones and your own colors, and a signal animation on the cables.</p>
+          <p class="small">• <b>Patch Mutator:</b> a separate one in every slot, and it can repair a sound.</p>
+          <p class="small">• <b>Levels and Morphs windows:</b> all the meters and all the morphs of a patch in one place.</p>
+          <p class="small">• <b>Automatic knob assignment,</b> faster work and many fixes.</p>
+          <p class="small">• <b>Hand Control (experimental):</b> turn morphs with your hand in front of the Mac's camera. Up–down and left–right (X and Y) work best; I haven't tested the other gestures yet.</p>
+          <p class="small">See the <a href="https://github.com/cubeg2/cube-g2-editor/releases/tag/v1.0">full list</a>, or the <a href="https://github.com/cubeg2/cube-g2-editor/blob/main/Sources/G2EditorApp/Resources/ReleaseNotes.md">notes for every version</a> (also in the app, under Settings ▸ Updates).</p>
+          <p class="small">📄 <b>Shortcuts &amp; Tricks:</b> a free four-page PDF with keyboard shortcuts and tips. <a href="https://discord.gg/2kUhfYRa2t">Join the Cube G2 Discord</a> to download it.</p>
+          <p style="margin-top:18px">I would be really grateful for your feedback, especially on the Sequence Editor and Hand Control. One sentence is enough.</p>
           <div class="cta">
-            <a class="btn discord" href="https://discord.gg/2kUhfYRa2t">Report on Discord</a>
+            <a class="btn discord" href="https://discord.gg/2kUhfYRa2t">Write on Discord</a>
+            <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSeoSqP36jOIYzCsFLuSn4FeuDXhBNf7V5pTh8YGOJLwOELDuQ/viewform">Fill in the survey</a>
             <a class="btn ghost" href="https://github.com/cubeg2/cube-g2-editor/issues/new/choose">Open an issue on GitHub</a>
           </div>
-          <p class="small">In the app, Settings ▸ Feedback shows what to include in a report and how to save a USB log.</p>
-          <p class="small">New in 0.1.12: knobs that keep up on large patches and a much faster patch browser, undo after loading, your own keyboard shortcuts, Add sequencer and many new Sequence Editor tools, level meters under the slot buttons and drag-and-drop of patches onto slots, plus fixes for the Patch Mutator and new patches. See the <a href="https://github.com/cubeg2/cube-g2-editor/releases/tag/v0.1.12">release notes</a>.</p>
-          <p class="small">📄 <b>Shortcuts &amp; Tricks:</b> a free four-page PDF with keyboard shortcuts and tips. <a href="https://discord.gg/2kUhfYRa2t">Join the Cube G2 Discord</a> to download it.</p>
-          <p class="small">What changed in each version: <a href="https://github.com/cubeg2/cube-g2-editor/blob/main/Sources/G2EditorApp/Resources/ReleaseNotes.md">release notes</a> (also in the app, under Settings ▸ Updates).</p>
         </div>
       </div>
     </div>
@@ -311,24 +291,42 @@ footer .links a:hover{color:var(--fg)}
       <h2 class="title">A closer look</h2>
       <p class="lead title">A few things that make patching faster than ever on the G2.</p>
 
+      <div class="row wide" style="--accent:var(--yellow)">
+        <div class="media">
+          <div class="window"><img src="assets/sequence-editor.jpg" srcset="assets/sequence-editor-1400.jpg 1400w, assets/sequence-editor.jpg 2600w" sizes="(max-width:1160px) 100vw, 1080px" width="2600" height="1612" loading="lazy" alt="Sequence Editor: five sequencers on the left, a melody of 32 steps with four chords above it in the middle, and ideas for new chords on the right"></div>
+        </div>
+        <div class="text">
+          <div>
+            <span class="eyebrow" style="color:var(--yellow)">New in 1.0.0</span>
+            <h3>Sequence Editor</h3>
+            <p>Rebuilt from scratch: all the sequencers of a patch in one window, with patterns up to 128 steps.</p>
+          </div>
+          <ul>
+            <li><b>Listen first, then decide.</b> Click an idea to hear it on the G2. Keep keeps it, Back returns to what you had.</li>
+            <li><b>Chords above the steps.</b> Turn on the bulb and point at a chord to hear your melody fitted to it.</li>
+            <li><b>Make a loop.</b> Chords, drums, bass and melody from one button, in the style and mood you choose.</li>
+            <li><b>A second melody for the first.</b> With Auto-fit it follows when you change the first melody or a chord.</li>
+          </ul>
+        </div>
+      </div>
+
       <div class="row wide" style="--accent:var(--green)">
         <div class="media">
           <div class="window"><img src="assets/variation-fader.jpg" srcset="assets/variation-fader-1400.jpg 1400w, assets/variation-fader.jpg 2656w" sizes="(max-width:1160px) 100vw, 1080px" width="2656" height="1610" loading="lazy" alt="The variation fader under the eight variation buttons stands between variations 2 and 3; knobs that change on the patch are highlighted"></div>
         </div>
         <div class="text">
           <div>
-            <span class="eyebrow" style="color:var(--green)">New in 0.1.8</span>
+            <span class="eyebrow" style="color:var(--green)">Variations</span>
             <h3>Variation fader</h3>
             <p>A slider under the variation buttons fades smoothly from one variation to the next. Play the morph live, or find a new sound halfway between two of yours.</p>
-            <div class="window" style="margin-top:24px"><img src="assets/fader-store-menu.jpg" width="1332" height="434" loading="lazy" alt="Right-click menu of the variation bar while the fader stands between variations 2 and 3: Store Fader Sound To, with Variation 1 to 8 in the submenu, and Compare Fader Sound With"></div>
           </div>
           <ul>
             <li><b>Drag the green knob.</b> Each dot is a variation. Between two dots you hear a mix of both: knobs glide, while switches and waveforms change when the slider reaches the next dot.</li>
             <li><b>See what changes.</b> While you drag, the patch lights up the controls that move on the way to the next variation.</li>
             <li><b>Release where you like.</b> On a dot, that variation plays as usual. Between two dots, the mixed sound keeps playing. Your eight variations stay as they are, and one <kbd>⌘Z</kbd> takes the whole move back.</li>
-            <li><b>Save the mix as a variation.</b> While the fader stands between two dots, right-click the variation bar ▸ Store Fader Sound To ▸ Variation 1–8. The sound you hear replaces that variation, on the G2 too. Pick an empty or spare variation if you want to keep all eight; <kbd>⌘Z</kbd> gives the old one back.</li>
+            <li><b>Save the mix as a variation.</b> While the fader stands between two dots, right-click the variation bar ▸ Save Fader Sound To ▸ Variation 1–8. The sound you hear replaces that variation, on the G2 too. Pick an empty or spare variation if you want to keep all eight; <kbd>⌘Z</kbd> gives the old one back.</li>
             <li><b>Check before you save.</b> Right-click ▸ Compare Fader Sound With ▸ a variation shows on the patch how the mixed sound differs from it.</li>
-            <li><b>In the Patch Mutator too.</b> The same fader sits under the Variations boxes. Right-click any box ▸ Store Fader Sound Here to keep the mix in Temporary Storage, or in Mother or Father to breed from it.</li>
+            <li><b>In the Patch Mutator too.</b> The same fader sits under the Variations boxes. Right-click any box ▸ Save Sound Here to keep the mix in Temporary Storage, or in Mother or Father to breed from it.</li>
           </ul>
         </div>
       </div>
@@ -339,7 +337,7 @@ footer .links a:hover{color:var(--fg)}
         </div>
         <div class="text">
           <div>
-            <span class="eyebrow" style="color:var(--blue)">New in 0.1.8</span>
+            <span class="eyebrow" style="color:var(--blue)">Variations</span>
             <h3>Compare two variations at a glance</h3>
             <p><b>Shift-click</b> a variation button and the patch shows how it differs from the one that is playing.</p>
           </div>
@@ -358,7 +356,7 @@ footer .links a:hover{color:var(--fg)}
           <div class="window fit" style="max-width:440px"><img src="assets/lock-menu.jpg" width="880" height="530" loading="lazy" alt="Right-click menu of the Noise colour knob with Lock Across Variations highlighted"></div>
         </div>
         <div>
-          <span class="eyebrow" style="color:var(--orange)">New in 0.1.8</span>
+          <span class="eyebrow" style="color:var(--orange)">Knobs</span>
           <h3>Lock a knob across all variations</h3>
           <p>Some settings should never change when you switch variations, like a master level or a tempo. Now you can lock them.</p>
           <ul>
@@ -376,7 +374,7 @@ footer .links a:hover{color:var(--fg)}
           <div class="window"><img src="assets/browser-expansion.jpg" width="580" height="1040" loading="lazy" alt="Patch browser search results with red bars next to patches that need an expansion board"></div>
         </div>
         <div>
-          <span class="eyebrow" style="color:var(--purple)">New in 0.1.8</span>
+          <span class="eyebrow" style="color:var(--purple)">DSP Load</span>
           <h3>Know how many voices you get</h3>
           <p>Tools ▸ DSP Load has a voice calculator. It shows how the four slots share the G2's DSPs and how many voices each slot really gets.</p>
           <ul>
@@ -396,7 +394,7 @@ footer .links a:hover{color:var(--fg)}
         </div>
         <div class="text">
           <div>
-            <span class="eyebrow" style="color:var(--yellow)">New in 0.1.3</span>
+            <span class="eyebrow" style="color:var(--yellow)">Patching</span>
             <h3>Building Blocks</h3>
             <p>Keep your favourite patch fragments, a filter section, a sequencer, a clock, as blocks and drag them onto any patch.</p>
           </div>
@@ -412,7 +410,6 @@ footer .links a:hover{color:var(--fg)}
       <div class="row flip" style="--accent:var(--purple)">
         <div class="media stack">
           <div class="window"><img src="assets/mutator-fader.jpg" width="1532" height="1056" loading="lazy" alt="Patch Mutator with six children bred from Mother, the eight variations with the variation fader between variations 2 and 3, and the Mutation settings panel on the Generate tab"></div>
-          <div class="window"><img src="assets/mutator-store.jpg" width="996" height="585" loading="lazy" alt="Right-click menu of a Temporary Storage box in the Patch Mutator with Store Fader Sound Here highlighted"></div>
         </div>
         <div>
           <span class="eyebrow" style="color:var(--purple)">Patch Mutator</span>
@@ -426,7 +423,7 @@ footer .links a:hover{color:var(--fg)}
             <li><b>Protect.</b> Keeps assigned knobs, pitch, loudness and tempo-synced timing in check.</li>
             <li><b>Amount and families.</b> Slide smoothly from Mother towards a target, or make a family of eight steps and copy it to variations 1–8.</li>
             <li><b>A/B compare.</b> Switch between Mother and any child with the space bar.</li>
-            <li><b>Variation fader.</b> <span style="color:var(--green)">New in 0.1.8.</span> Fade between your eight variations under the Variations boxes, and right-click any box ▸ Store Fader Sound Here to keep the mix.</li>
+            <li><b>Variation fader.</b> Fade between your eight variations under the Variations boxes, and right-click any box ▸ Save Sound Here to keep the mix.</li>
           </ul>
         </div>
       </div>
@@ -473,7 +470,7 @@ footer .links a:hover{color:var(--fg)}
         <p class="lead" style="margin-top:0">You only need to do this once for every new version. The editor tells you when a new one is out.</p>
         <p class="why">Why? Cube G2 Editor is an independent app that isn't registered with Apple, so macOS can't verify it automatically. This is common for free, independent software.</p>
         <div class="cta" style="justify-content:flex-start">
-          <a class="btn primary" data-download href="https://github.com/cubeg2/cube-g2-editor/releases/download/v0.1.12/Cube-G2-Editor-0.1.12-beta.dmg">
+          <a class="btn primary" data-download href="https://github.com/cubeg2/cube-g2-editor/releases/download/v1.0/Cube-G2-Editor-1.0.dmg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
             Download for Mac</a>
         </div>
@@ -486,7 +483,8 @@ footer .links a:hover{color:var(--fg)}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Nord Modular G2 with OS 1.62, connected over USB</li>
         </ul>
         <p class="why" style="margin-top:14px">The G2X and G2 Engine have not been tested yet. Intel Macs are not supported.</p>
-        <div class="warn"><b>Back up your banks first.</b> This is beta software and it sends patches to your synth. Use Synth ▸ Download Banks from G2… before you start.</div>
+        <p class="why" style="margin-top:14px"><b>The first start may take a moment.</b> The editor draws pictures of the modules and makes a list of the patches in your folder. It does this once, and then it works much faster.</p>
+        <p class="why" style="margin-top:14px"><b>Tip:</b> Synth ▸ Download Banks from G2… saves all your banks to your Mac.</p>
       </div>
     </div>
   </section>
@@ -495,11 +493,11 @@ footer .links a:hover{color:var(--fg)}
     <div class="wrap">
       <span class="eyebrow" style="color:var(--blue)">Community</span>
       <h2>Made with G2 players</h2>
-      <p class="lead">Tell us what works, what breaks and what you miss. The beta gets better with every report.</p>
+      <p class="lead">Tell us what works, what breaks and what you miss. The editor gets better with every report.</p>
       <div class="grid">
         <div class="card">
           <h3>Discord</h3>
-          <p>Bug reports, ideas and beta talk. Post problems in #bug-reports and wishes in #feedback.</p>
+          <p>Bug reports, ideas and patch talk. Post problems in #bug-reports and wishes in #feedback.</p>
           <a class="btn discord" href="https://discord.gg/2kUhfYRa2t">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.6 19.6 0 0015.4 3l-.6 1.3a18.2 18.2 0 00-5.6 0L8.6 3a19.5 19.5 0 00-4.9 1.4C.6 9 0 13.6.3 18.1a19.8 19.8 0 006 3l1.3-2a12.7 12.7 0 01-2-1l.5-.4a14 14 0 0011.9 0l.5.4a12.7 12.7 0 01-2 1l1.3 2a19.7 19.7 0 006-3c.4-5.2-.7-9.8-3.5-13.7zM8.7 15.3c-1.2 0-2.1-1-2.1-2.3s.9-2.3 2.1-2.3 2.2 1 2.1 2.3c0 1.3-.9 2.3-2.1 2.3zm6.6 0c-1.2 0-2.1-1-2.1-2.3s.9-2.3 2.1-2.3 2.2 1 2.1 2.3c0 1.3-.9 2.3-2.1 2.3z"/></svg>
             Join the Discord</a>
@@ -548,7 +546,7 @@ footer .links a:hover{color:var(--fg)}
       link.title = dmg.name;
     });
     const size = (dmg.size / 1048576).toFixed(1);
-    const version = release.tag_name.replace(/^v/, "");
+    const version = release.tag_name.replace(/^v/, "").replace(/^(\d+\.\d+)$/, "$1.0");
     document.querySelectorAll("[data-file]").forEach((el) => {
       el.textContent = `Version ${version} · ${size} MB · macOS 15 or later`;
     });
